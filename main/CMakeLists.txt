@@ -71,6 +71,9 @@ target_sources(${COMPONENT_LIB}
 	NDEF/Record.swift
 	NDEF/Records/EmptyRecord.swift
 	NDEF/Records/URIRecord.swift
+
+	LED/Animations/Animation.swift
+	LED/Animations/RaceCar.swift
 )
 
 add_custom_command(
