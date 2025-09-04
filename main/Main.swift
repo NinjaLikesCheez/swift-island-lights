@@ -6,9 +6,16 @@ func main() {
 	let strip = Strip(gpioPin: 0, maxLeds: count)
 	strip.clear()
 
-	print("Running Race Cars")
+	let randomAnimation = Animations.random
 
-	let raceCars = RaceCars(strip)
+	print("Running \(randomAnimation.name)")
 
-	raceCars.run()
+	switch randomAnimation {
+	case .raceCars:
+		let animation = RaceCars(strip)
+		animation.run()
+	case .bouncerCars:
+		let animation = BouncerCars(strip)
+		animation.run()
+	}
 }

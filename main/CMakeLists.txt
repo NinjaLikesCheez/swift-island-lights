@@ -74,6 +74,7 @@ target_sources(${COMPONENT_LIB}
 
 	LED/Animations/Animation.swift
 	LED/Animations/RaceCar.swift
+	LED/Animations/BouncerCars.swift
 )
 
 add_custom_command(

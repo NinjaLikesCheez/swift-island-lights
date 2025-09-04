@@ -5,3 +5,21 @@ protocol Animation {
 
 	func run()
 }
+
+enum Animations: CaseIterable {
+	case raceCars
+	case bouncerCars
+
+	static var random: Animations {
+		Self.allCases.randomElement()!
+	}
+
+	var name: String {
+		switch self {
+		case .raceCars:
+			return "Race Cars"
+		case .bouncerCars:
+			return "Bouncer Cars"
+		}
+	}
+}
