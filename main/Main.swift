@@ -17,5 +17,8 @@ func main() {
 	case .bouncerCars:
 		let animation = BouncerCars(strip)
 		animation.run()
+	case .christmasTree:
+		let animation = ChristmasTree(strip)
+		animation.run()
 	}
 }

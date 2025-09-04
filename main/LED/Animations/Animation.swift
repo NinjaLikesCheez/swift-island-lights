@@ -9,6 +9,7 @@ protocol Animation {
 enum Animations: CaseIterable {
 	case raceCars
 	case bouncerCars
+	case christmasTree
 
 	static var random: Animations {
 		Self.allCases.randomElement()!
@@ -20,6 +21,8 @@ enum Animations: CaseIterable {
 			return "Race Cars"
 		case .bouncerCars:
 			return "Bouncer Cars"
+		case .christmasTree:
+			return "Christmas Tree"
 		}
 	}
 }
