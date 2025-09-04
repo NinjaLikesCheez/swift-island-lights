@@ -1,5 +1,6 @@
 struct Strip {
 	private let handle: led_strip_handle_t
+	public let ledCount: Int
 
 	struct Color {
 		static var off = Color(red: 0, green: 0, blue: 0)
@@ -33,6 +34,8 @@ struct Strip {
 	}
 
 	init(gpioPin: Int, maxLeds: Int, brightness: UInt8 = 100) {
+		self.ledCount = maxLeds
+
 		var handle = led_strip_handle_t(bitPattern: 0)
 		var stripConfig = led_strip_config_t(
 			strip_gpio_num: Int32(gpioPin),
